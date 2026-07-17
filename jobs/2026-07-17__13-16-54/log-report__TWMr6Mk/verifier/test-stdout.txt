@@ -1,0 +1,50 @@
+============================= test session starts ==============================
+platform linux -- Python 3.12.13, pytest-8.4.1, pluggy-1.6.0
+rootdir: /tests
+plugins: json-ctrf-0.3.5
+collected 3 items
+
+../tests/test_outputs.py FFF                                             [100%]
+
+=================================== FAILURES ===================================
+_____________________________ test_total_requests ______________________________
+
+    def test_total_requests():
+        """Verifies success criterion 1: total_requests corresponds to the total requests count in the log."""
+        report_path = Path("/app/report.json")
+>       assert report_path.exists(), "report.json does not exist"
+E       AssertionError: report.json does not exist
+E       assert False
+E        +  where False = exists()
+E        +    where exists = PosixPath('/app/report.json').exists
+
+/tests/test_outputs.py:30: AssertionError
+_______________________________ test_unique_ips ________________________________
+
+    def test_unique_ips():
+        """Verifies success criterion 2: unique_ips corresponds to the number of unique IP addresses."""
+        report_path = Path("/app/report.json")
+>       assert report_path.exists(), "report.json does not exist"
+E       AssertionError: report.json does not exist
+E       assert False
+E        +  where False = exists()
+E        +    where exists = PosixPath('/app/report.json').exists
+
+/tests/test_outputs.py:43: AssertionError
+________________________________ test_top_path _________________________________
+
+    def test_top_path():
+        """Verifies success criterion 3: top_path corresponds to the most requested URL path."""
+        report_path = Path("/app/report.json")
+>       assert report_path.exists(), "report.json does not exist"
+E       AssertionError: report.json does not exist
+E       assert False
+E        +  where False = exists()
+E        +    where exists = PosixPath('/app/report.json').exists
+
+/tests/test_outputs.py:56: AssertionError
+=========================== short test summary info ============================
+FAILED ../tests/test_outputs.py::test_total_requests - AssertionError: report...
+FAILED ../tests/test_outputs.py::test_unique_ips - AssertionError: report.jso...
+FAILED ../tests/test_outputs.py::test_top_path - AssertionError: report.json ...
+============================== 3 failed in 0.06s ===============================

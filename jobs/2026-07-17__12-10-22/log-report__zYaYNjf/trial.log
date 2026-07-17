@@ -1,0 +1,18 @@
+Skipping image OS validation for hb__a7767d177f9bc3cae1cdd2d6de388e27: docker inspect returned 1
+Collecting main service artifacts
+Failed to download artifact '/app/out.json' from service 'main' (best-effort)
+Traceback (most recent call last):
+  File "C:\Users\gayatri1213\AppData\Roaming\uv\tools\harbor\Lib\site-packages\harbor\trial\artifact_handler.py", line 330, in _download_artifact
+    await source_env.service_download_file(
+  File "C:\Users\gayatri1213\AppData\Roaming\uv\tools\harbor\Lib\site-packages\harbor\environments\docker\docker.py", line 1025, in service_download_file
+    await self.download_file(source_path, target_path)
+  File "C:\Users\gayatri1213\AppData\Roaming\uv\tools\harbor\Lib\site-packages\harbor\environments\docker\docker.py", line 1010, in download_file
+    await self._platform.download_file(source_path, target_path)
+  File "C:\Users\gayatri1213\AppData\Roaming\uv\tools\harbor\Lib\site-packages\harbor\environments\docker\docker_unix.py", line 185, in download_file
+    await self._env._run_docker_compose_command(
+  File "C:\Users\gayatri1213\AppData\Roaming\uv\tools\harbor\Lib\site-packages\harbor\environments\docker\docker.py", line 631, in _run_docker_compose_command
+    raise RuntimeError(
+RuntimeError: Docker compose command failed for environment log-report. Command: docker compose --project-name log-report__zyaynjf__env --project-directory C:\Users\gayatri1213\Downloads\fix-task-broken\log-report\environment -f C:\Users\gayatri1213\AppData\Local\Temp\tmpfo2m8vq2\log-report__zYaYNjf__env-docker-compose-resources.json -f C:\Users\gayatri1213\AppData\Roaming\uv\tools\harbor\Lib\site-packages\harbor\environments\docker\docker-compose-build.yaml -f C:\Users\gayatri1213\AppData\Local\Temp\tmp2d07armq\docker-compose-mounts.json cp main:/app/out.json jobs\2026-07-17__12-10-22\log-report__zYaYNjf\artifacts\app\out.json. Return code: 1. Stdout:  log-report__zyaynjf__env-main-1 copy log-report__zyaynjf__env-main-1:/app/out.json to jobs\2026-07-17__12-10-22\log-report__zYaYNjf\artifacts\app\out.json Copying
+Error response from daemon: Could not find the file /app/out.json in container 2cfac7be719b437ef60f641976ce80f8778327d3e683322739952430bce2650b
+. Stderr: None. 
+Trial log-report__zYaYNjf failed: No reward file found at jobs\2026-07-17__12-10-22\log-report__zYaYNjf\verifier\reward.txt or jobs\2026-07-17__12-10-22\log-report__zYaYNjf\verifier\reward.json

@@ -1,0 +1,56 @@
+{
+    "results": {
+        "tool": {
+            "name": "pytest",
+            "version": "8.4.1"
+        },
+        "summary": {
+            "tests": 3,
+            "passed": 0,
+            "failed": 3,
+            "skipped": 0,
+            "pending": 0,
+            "other": 0,
+            "start": 1784274425.5134223,
+            "stop": 1784274425.557998
+        },
+        "tests": [
+            {
+                "name": "test_outputs.py::test_total_requests",
+                "status": "failed",
+                "raw_status": "call_failed",
+                "duration": 0.0016087759995571105,
+                "start": 1784274425.5277061,
+                "stop": 1784274425.5471451,
+                "retries": 0,
+                "file_path": "test_outputs.py",
+                "trace": "def test_total_requests():\n        \"\"\"Verifies success criterion 1: total_requests corresponds to the total requests count in the log.\"\"\"\n        report_path = Path(\"/app/report.json\")\n>       assert report_path.exists(), \"report.json does not exist\"\nE       AssertionError: report.json does not exist\nE       assert False\nE        +  where False = exists()\nE        +    where exists = PosixPath('/app/report.json').exists\n\n/tests/test_outputs.py:30: AssertionError",
+                "message": "The test failed in the call phase due to an assertion error"
+            },
+            {
+                "name": "test_outputs.py::test_unique_ips",
+                "status": "failed",
+                "raw_status": "call_failed",
+                "duration": 0.0009437799999432173,
+                "start": 1784274425.5474696,
+                "stop": 1784274425.551707,
+                "retries": 0,
+                "file_path": "test_outputs.py",
+                "trace": "def test_unique_ips():\n        \"\"\"Verifies success criterion 2: unique_ips corresponds to the number of unique IP addresses.\"\"\"\n        report_path = Path(\"/app/report.json\")\n>       assert report_path.exists(), \"report.json does not exist\"\nE       AssertionError: report.json does not exist\nE       assert False\nE        +  where False = exists()\nE        +    where exists = PosixPath('/app/report.json').exists\n\n/tests/test_outputs.py:43: AssertionError",
+                "message": "The test failed in the call phase due to an assertion error"
+            },
+            {
+                "name": "test_outputs.py::test_top_path",
+                "status": "failed",
+                "raw_status": "call_failed",
+                "duration": 0.0008329890001732565,
+                "start": 1784274425.5520904,
+                "stop": 1784274425.5572128,
+                "retries": 0,
+                "file_path": "test_outputs.py",
+                "trace": "def test_top_path():\n        \"\"\"Verifies success criterion 3: top_path corresponds to the most requested URL path.\"\"\"\n        report_path = Path(\"/app/report.json\")\n>       assert report_path.exists(), \"report.json does not exist\"\nE       AssertionError: report.json does not exist\nE       assert False\nE        +  where False = exists()\nE        +    where exists = PosixPath('/app/report.json').exists\n\n/tests/test_outputs.py:56: AssertionError",
+                "message": "The test failed in the call phase due to an assertion error"
+            }
+        ]
+    }
+}
